@@ -38,3 +38,9 @@ Cada paradigma es ideal para la resolución de un conjunto de problemas particul
 **Dirigido por eventos.** El flujo del programa está determinado por sucesos externos (por ejemplo, una acción del usuario).
 
 **Orientado a aspectos.** Apunta a dividir el programa en módulos independientes, cada uno con un comportamiento bien definido.
+
+### **Webgrafía** 
+•	https://jarroba.com/paradigmas-de-programacion/
+•	http://www.4rsoluciones.com/blog/que-son-los-paradigmas-de-programacion-2/
+•	https://www.ecured.cu/Paradigmas_de_programación
+•	https://es.wikipedia.org/wiki/Paradigma_de_programación
